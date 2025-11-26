@@ -23,7 +23,7 @@ public class GestorReservas {
 
     for (int i = 0; i < contador; i++) {
         System.out.println(reservas[i].obtenerDetalles());
-        total += reservas[i].calcularCosto();  // POLIMORFISMO ♛
+        total += reservas[i].calcularCosto(); 
     }
 
     return total;
